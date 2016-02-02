@@ -92,6 +92,3 @@ Click link, and you should see your hello's test ui.
 
 Click :ref:`dessert-test_ui` to view more information.
 
-
-Logging Query
--------------
